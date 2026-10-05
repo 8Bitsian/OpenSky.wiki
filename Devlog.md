@@ -1,0 +1,1 @@
+I am starting to put together a weather api app using Python, PyQt5, and OpenWeatherMap.org
