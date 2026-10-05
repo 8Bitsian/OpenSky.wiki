@@ -1,4 +1,3 @@
----
 ### OpenSky Wiki
 
 [Home](Home) · [Credits](Credits) · [Devlog](Devlog)
