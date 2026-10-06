@@ -34,7 +34,7 @@ The current version can:
 
 ## Development Log
 
-### October 5, 2026 — Initial Development Stream (12 Hours)
+### October 3, 2026 — Initial Development Stream (12 Hours)
 
 **Session length:** Approximately 12 hours  
 **Platform:** Twitch  
@@ -111,6 +111,63 @@ The application connects to the OpenWeatherMap API and displays current weather 
 - Add automatic weather updates
 - Improve the application layout
 - Add tests for weather data and temperature conversion
+
+---
+
+### October 5, 2026 — Development Stream (6.5 Hours)
+
+**Session length:** 6 Hours
+**Platform:** [Twitch, local development, GitHub, etc.]  
+**Version or milestone:** [For example: v0.2 - Weather Details]
+
+#### Summary
+
+[Briefly describe what you worked on during this session.]
+
+#### Completed Work
+
+- [Completed task]
+- [Completed task]
+- [Completed task]
+
+#### Changes Made
+
+- [Describe an important code or interface change.]
+- [Describe a configuration or documentation change.]
+- [Describe a refactoring or architectural change.]
+
+#### Challenges
+
+- [Describe a problem or obstacle.]
+- [Describe what required additional research or debugging.]
+
+#### Solutions
+
+- [Explain how the problem was solved.]
+- [Mention any libraries, tools, or techniques that helped.]
+
+#### Lessons Learned
+
+- [What did you learn?]
+- [What would you do differently next time?]
+
+#### Testing
+
+- [Describe what was tested.]
+- [Mention any known issues.]
+- [Record whether the feature works as expected.]
+
+#### Next Steps
+
+- [Next task]
+- [Next task]
+- [Next task]
+
+#### Related Links
+
+- [GitHub issue](https://github.com/YOUR_USERNAME/OpenSky/issues/NUMBER)
+- [Pull request](https://github.com/YOUR_USERNAME/OpenSky/pull/NUMBER)
+- [Stream recording or video link](https://www.twitch.tv/8bitsoftware)
 
 ---
 
