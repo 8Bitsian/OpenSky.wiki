@@ -58,7 +58,7 @@ To learn more about installing and running OpenSky, visit the [project repositor
 You will need:
 
 - Python 3.8 or newer
-- PyQt5
+- PyQt6
 - An OpenWeatherMap API key
 - An active internet connection
 
@@ -74,9 +74,9 @@ OpenSky was inspired by the Python weather application project demonstrated by B
 
 OpenSky also uses:
 
-- Python
-- PyQt5
-- OpenWeatherMap
+- Python 3.14
+- PyQt6 GUI
+- OpenWeatherMap.org API Key
 - The Python community's libraries and documentation
 
 For more information, visit the [Credits](Credits) page.
