@@ -2,7 +2,7 @@
 
 [Home](Home) · [Credits](Credits) · [Devlog](Devlog)
 
-**OpenSky** is an open-source desktop weather application built with Python and PyQt5.
+**OpenSky** is an open-source desktop weather application built with Python 3.14 and PyQt6.
 
 [View the repository on GitHub](https://github.com/8Bitsian/OpenSky)
 
